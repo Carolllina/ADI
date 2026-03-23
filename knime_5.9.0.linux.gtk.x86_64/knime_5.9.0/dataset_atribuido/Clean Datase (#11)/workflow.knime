@@ -23,8 +23,8 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="-65"/>
-                    <entry key="1" type="xint" value="125"/>
+                    <entry key="0" type="xint" value="-185"/>
+                    <entry key="1" type="xint" value="109"/>
                     <entry key="2" type="xint" value="0"/>
                     <entry key="3" type="xint" value="0"/>
                 </config>
@@ -39,8 +39,8 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="885"/>
-                    <entry key="1" type="xint" value="134"/>
+                    <entry key="0" type="xint" value="1295"/>
+                    <entry key="1" type="xint" value="124"/>
                     <entry key="2" type="xint" value="0"/>
                     <entry key="3" type="xint" value="0"/>
                 </config>
@@ -55,8 +55,8 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="35"/>
-                    <entry key="1" type="xint" value="120"/>
+                    <entry key="0" type="xint" value="-60"/>
+                    <entry key="1" type="xint" value="114"/>
                     <entry key="2" type="xint" value="-1"/>
                     <entry key="3" type="xint" value="-1"/>
                 </config>
@@ -71,8 +71,8 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="585"/>
-                    <entry key="1" type="xint" value="130"/>
+                    <entry key="0" type="xint" value="725"/>
+                    <entry key="1" type="xint" value="134"/>
                     <entry key="2" type="xint" value="-1"/>
                     <entry key="3" type="xint" value="-1"/>
                 </config>
@@ -103,8 +103,8 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="140"/>
-                    <entry key="1" type="xint" value="120"/>
+                    <entry key="0" type="xint" value="35"/>
+                    <entry key="1" type="xint" value="114"/>
                     <entry key="2" type="xint" value="-1"/>
                     <entry key="3" type="xint" value="-1"/>
                 </config>
@@ -119,8 +119,8 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="260"/>
-                    <entry key="1" type="xint" value="125"/>
+                    <entry key="0" type="xint" value="230"/>
+                    <entry key="1" type="xint" value="124"/>
                     <entry key="2" type="xint" value="-1"/>
                     <entry key="3" type="xint" value="-1"/>
                 </config>
@@ -136,7 +136,7 @@
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
                     <entry key="0" type="xint" value="350"/>
-                    <entry key="1" type="xint" value="130"/>
+                    <entry key="1" type="xint" value="119"/>
                     <entry key="2" type="xint" value="-1"/>
                     <entry key="3" type="xint" value="-1"/>
                 </config>
@@ -151,8 +151,8 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="530"/>
-                    <entry key="1" type="xint" value="229"/>
+                    <entry key="0" type="xint" value="600"/>
+                    <entry key="1" type="xint" value="134"/>
                     <entry key="2" type="xint" value="-1"/>
                     <entry key="3" type="xint" value="-1"/>
                 </config>
@@ -167,8 +167,8 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="680"/>
-                    <entry key="1" type="xint" value="119"/>
+                    <entry key="0" type="xint" value="830"/>
+                    <entry key="1" type="xint" value="114"/>
                     <entry key="2" type="xint" value="-1"/>
                     <entry key="3" type="xint" value="-1"/>
                 </config>
@@ -183,8 +183,24 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="785"/>
-                    <entry key="1" type="xint" value="229"/>
+                    <entry key="0" type="xint" value="1065"/>
+                    <entry key="1" type="xint" value="124"/>
+                    <entry key="2" type="xint" value="-1"/>
+                    <entry key="3" type="xint" value="-1"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_17">
+            <entry key="id" type="xint" value="17"/>
+            <entry key="node_settings_file" type="xstring" value="Column Filter (#17)/settings.xml"/>
+            <entry key="node_is_meta" type="xboolean" value="false"/>
+            <entry key="node_type" type="xstring" value="NativeNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="120"/>
+                    <entry key="1" type="xint" value="124"/>
                     <entry key="2" type="xint" value="-1"/>
                     <entry key="3" type="xint" value="-1"/>
                 </config>
@@ -212,7 +228,7 @@
         </config>
         <config key="connection_3">
             <entry key="sourceID" type="xint" value="8"/>
-            <entry key="destID" type="xint" value="9"/>
+            <entry key="destID" type="xint" value="17"/>
             <entry key="sourcePort" type="xint" value="1"/>
             <entry key="destPort" type="xint" value="1"/>
         </config>
@@ -243,6 +259,12 @@
         <config key="connection_8">
             <entry key="sourceID" type="xint" value="16"/>
             <entry key="destID" type="xint" value="2"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="1"/>
+        </config>
+        <config key="connection_9">
+            <entry key="sourceID" type="xint" value="17"/>
+            <entry key="destID" type="xint" value="9"/>
             <entry key="sourcePort" type="xint" value="1"/>
             <entry key="destPort" type="xint" value="1"/>
         </config>

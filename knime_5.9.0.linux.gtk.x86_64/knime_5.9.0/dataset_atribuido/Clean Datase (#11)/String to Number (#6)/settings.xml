@@ -77,12 +77,12 @@
             <entry key="index" type="xint" value="1"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 8736, Cols: 22"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 8736, Cols: 24"/>
             <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="087099f9-21b6-4188-9013-076c6eae557f"/>
+        <entry key="file_store_id" type="xstring" value="74cb9100-8def-4491-8bb1-3e5423012b1c"/>
     </config>
 </config>

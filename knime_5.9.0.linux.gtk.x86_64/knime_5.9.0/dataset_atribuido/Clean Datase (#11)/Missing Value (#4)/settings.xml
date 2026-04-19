@@ -28,7 +28,7 @@
                 </config>
             </config>
             <config key="org.knime.core.data.def.DoubleCell">
-                <entry key="factoryID" type="xstring" value="org.knime.base.node.preproc.pmml.missingval.handlers.MedianNumberMissingCellHandlerFactory"/>
+                <entry key="factoryID" type="xstring" value="org.knime.base.node.preproc.pmml.missingval.handlers.DoNothingMissingCellHandlerFactory"/>
                 <config key="settings">
                     <entry key="@class" type="xstring" isnull="true" value=""/>
                 </config>
@@ -49,7 +49,7 @@
     </config>
     <config key="variables"/>
     <config key="nodeAnnotation">
-        <entry key="text" type="xstring" value="Delete wrong Date rows%%00010And Median to missing floats"/>
+        <entry key="text" type="xstring" value="Delete wrong Date rows"/>
         <entry key="contentType" type="xstring" value="text/plain"/>
         <entry key="bgcolor" type="xint" value="16777215"/>
         <entry key="x-coordinate" type="xint" value="0"/>
@@ -84,7 +84,7 @@
             <entry key="index" type="xint" value="1"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 8732, Cols: 22"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 8732, Cols: 24"/>
             <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
         <config key="port_2">
@@ -99,6 +99,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="2496134f-4f6b-4b02-a516-508700e7f20e"/>
+        <entry key="file_store_id" type="xstring" value="0fa9c8d5-a86e-46d1-8953-e6ca11aae514"/>
     </config>
 </config>

@@ -8,7 +8,7 @@
     <config key="model">
         <config key="expressions">
             <config key="element 0">
-                <entry key="expression" type="xstring" value="if (isMissing(column(&quot;Total (kWh)&quot;)))%%00010    column(&quot;Low Voltage (kWh)&quot;) +%%00010    column(&quot;Medium Voltage (kWh)&quot;) +%%00010    column(&quot;High Voltage (kWh)&quot;) +%%00010    column(&quot;Very High Voltage (kWh)&quot;);%%00010else%%00010    column(&quot;Total (kWh)&quot;);%%00010"/>
+                <entry key="expression" type="xstring" value="column(&quot;Low Voltage (kWh)&quot;) +%%00010column(&quot;Medium Voltage (kWh)&quot;) +%%00010column(&quot;High Voltage (kWh)&quot;) +%%00010column(&quot;Very High Voltage (kWh)&quot;)%%00010"/>
                 <entry key="outputName" type="xstring" value="Total (kWh)"/>
                 <config key="outputType">
                     <entry key="cell_class" type="xstring" value="org.knime.core.data.def.DoubleCell"/>
@@ -66,6 +66,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="dede0036-c154-428e-b709-28c7c4deaa37"/>
+        <entry key="file_store_id" type="xstring" value="49548d31-15a8-493e-bfa9-4fee2d3d8ee5"/>
     </config>
 </config>

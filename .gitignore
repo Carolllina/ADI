@@ -3,4 +3,5 @@
 !consumption_dataset.csv
 !consumption_explanation.txt
 !.gitignore
-
+!Dataset_escolhido/
+!Life Expectancy Data.csv
